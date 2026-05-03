@@ -1,0 +1,25 @@
+/* Minimal global styles — demo-friendly, no heavy theming */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.45;
+}
+
+code {
+  font-size: 0.9em;
+  background: #eee;
+  padding: 1px 6px;
+  border-radius: 4px;
+}
+
+button:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}

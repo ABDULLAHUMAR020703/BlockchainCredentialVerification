@@ -1,0 +1,103 @@
+[
+  {
+    "event": "fraud_detected",
+    "timestamp": "2026-05-03T11:05:15.669409+00:00",
+    "status": "rejected",
+    "user_id": 1,
+    "fraud_score": 0.9837,
+    "risk_level": "High Risk",
+    "holder_address": "0x1234567890123456789012345678901234567890"
+  },
+  {
+    "event": "fraud_detected",
+    "timestamp": "2026-05-03T11:06:17.203274+00:00",
+    "status": "rejected",
+    "user_id": 1,
+    "fraud_score": 0.9655,
+    "risk_level": "High Risk",
+    "holder_address": "0x1234567890123456789012345678901234567890"
+  },
+  {
+    "event": "fraud_detected",
+    "timestamp": "2026-05-03T11:06:35.196741+00:00",
+    "status": "rejected",
+    "user_id": 1,
+    "fraud_score": 0.9655,
+    "risk_level": "High Risk",
+    "holder_address": "0x1234567890123456789012345678901234567890"
+  },
+  {
+    "event": "fraud_detected",
+    "timestamp": "2026-05-03T11:08:14.412850+00:00",
+    "status": "rejected",
+    "user_id": 1,
+    "fraud_score": 0.9386,
+    "risk_level": "High Risk",
+    "holder_address": "0x1234567890123456789012345678901234567890"
+  },
+  {
+    "event": "fraud_detected",
+    "timestamp": "2026-05-03T11:08:20.137177+00:00",
+    "status": "rejected",
+    "user_id": 1,
+    "fraud_score": 0.9386,
+    "risk_level": "High Risk",
+    "holder_address": "0x1234567890123456789012345678901234567890"
+  },
+  {
+    "event": "fraud_detected",
+    "timestamp": "2026-05-03T11:46:10.645215+00:00",
+    "status": "rejected",
+    "user_id": 1,
+    "fraud_score": 0.9837,
+    "risk_level": "High Risk",
+    "holder_address": "0x1234567890123456789012345678901234567890"
+  },
+  {
+    "event": "fraud_detected",
+    "timestamp": "2026-05-03T11:48:04.973464+00:00",
+    "status": "rejected",
+    "user_id": 1,
+    "fraud_score": 0.9837,
+    "risk_level": "High Risk",
+    "holder_address": "0x1234567890123456789012345678901234567890"
+  },
+  {
+    "event": "fraud_detected",
+    "timestamp": "2026-05-03T12:07:31.486548+00:00",
+    "status": "rejected",
+    "user_id": 1,
+    "fraud_score": 0.9837,
+    "risk_level": "High Risk",
+    "holder_address": "0x1234567890123456789012345678901234567890"
+  },
+  {
+    "event": "fraud_detected",
+    "timestamp": "2026-05-03T12:11:37.233998+00:00",
+    "status": "rejected",
+    "user_id": 1,
+    "fraud_score": 0.9837,
+    "risk_level": "High Risk",
+    "holder_address": "0x1234567890123456789012345678901234567890"
+  },
+  {
+    "event": "fraud_detected",
+    "timestamp": "2026-05-03T12:13:34.262757+00:00",
+    "status": "rejected",
+    "user_id": 1,
+    "fraud_score": 0.9837,
+    "risk_level": "High Risk",
+    "holder_address": "0x1234567890123456789012345678901234567890"
+  },
+  {
+    "event": "credential_issued",
+    "timestamp": "2026-05-03T12:24:01.394391+00:00",
+    "status": "success",
+    "user_id": 1,
+    "credential_id": 1,
+    "fraud_score": 0.9837,
+    "risk_level": "High Risk",
+    "tx_hash": "0x3aff8da1255e46d9d9f8c5a439e010969960fd66def4a5becca7bf4cdf937a95",
+    "credential_status": "flagged"
+  }
+]

@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+venv/
+env/
+.venv/
+
+# Environment
+.env
+
+# ML Model artifacts
+ml_model/models/*.pkl
+ml_model/models/*.joblib
+ml_model/data/*.csv
+ml_model/data/*.json
+
+# Node / Hardhat
+node_modules/
+blockchain/cache/
+blockchain/artifacts/
+blockchain/typechain-types/
+
+# Frontend
+frontend/node_modules/
+frontend/build/
+frontend/dist/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# SQLite databases
+*.db
+.pytest_cache/
